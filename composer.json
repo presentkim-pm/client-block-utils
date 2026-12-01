@@ -1,6 +1,6 @@
 {
-  "name": "presentkim/library-name",
-  "description": "Description of Library",
+  "name": "presentkim/client-block-utils",
+  "description": "A library for axolotl-pm/PocketMine-MP",
   "type": "library",
   "license": "MIT",
   "require": {
@@ -16,12 +16,12 @@
   },
   "autoload": {
     "psr-4": {
-      "kim\\present\\libraryname\\": "src/kim/present/libraryname/"
+      "kim\\present\\clientblockutils\\": "src/kim/present/clientblockutils/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "kim\\present\\libraryname\\tests\\": "tests/"
+      "kim\\present\\clientblockutils\\tests\\": "tests/"
     }
   },
   "scripts": {
