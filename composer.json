@@ -1,6 +1,6 @@
 {
   "name": "presentkim/client-block-utils",
-  "description": "A library for axolotl-pm/PocketMine-MP",
+  "description": "Show blocks that only exist on the client, for one player or every viewer, on axolotl-pm/PocketMine-MP",
   "type": "library",
   "license": "MIT",
   "require": {

@@ -26,17 +26,14 @@ declare(strict_types=1);
 
 namespace kim\present\clientblockutils;
 
-final class ClientBlockUtils{
-    /** This class only provides static members and cannot be instantiated. */
-    private function __construct(){
-    }
+use pocketmine\network\mcpe\protocol\UpdateBlockPacket;
 
-    /**
-     * Returns a greeting for the given name.
-     *
-     * This is an example method, replace it with your own library code.
-     */
-    public static function greet(string $name) : string{
-        return "Hello, {$name}!";
-    }
+/**
+ * A data layer of a block on the client. Every block position has two: the normal layer holds the block itself, the
+ * liquid layer holds a liquid inside it (a waterlogged block). The server only uses the normal layer, so the liquid
+ * layer can show a client-only block (a light block, for example) without hiding the real one.
+ */
+enum ClientBlockLayer : int{
+    case NORMAL = UpdateBlockPacket::DATA_LAYER_NORMAL;
+    case LIQUID = UpdateBlockPacket::DATA_LAYER_LIQUID;
 }
